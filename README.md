@@ -33,7 +33,7 @@ omarchy theme remove cobalt-dunes
 - Windows, menus and notifications in the dunes' deep cobalt shadow, with the crest's coral as the accent.
 - Vivid terminal colors taken from the wallpaper: cobalt ridgelines, coral and warm sand.
 - A top bar that follows your Omarchy bar setting.
-- GTK 3 / GTK 4 styling and orange Yaru folder icons.
+- GTK 3 / GTK 4 styling.
 - Application configs derive from `colors.toml` through Omarchy templates.
 
 ## Wallpapers
